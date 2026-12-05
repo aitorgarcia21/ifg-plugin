@@ -1,8 +1,8 @@
 {
   "name": "ifg",
   "displayName": "IFG",
-  "version": "1.0.44",
-  "description": "For tax professionals. Claude gets the official tax text in force on the date of the facts, with its status, its versions and a clickable link to the official source, together with the guidance, case law and treaties linked to it. Covers 32 European jurisdictions (all 27 EU member states, French overseas territories, Switzerland and cantons, the UK, Monaco, Andorra, Liechtenstein), plus bilateral tax treaties and the MLI, EU law, OECD and UN Models. Requires an IFG account.",
+  "version": "1.0.45",
+  "description": "For tax professionals. Claude gets the official tax text in force on the date of the facts, with its status, its versions and a clickable link to the official source, together with the guidance, case law and treaties linked to it. Covers 32 European jurisdictions (all 27 EU member states, French overseas territories, Switzerland and cantons, the UK, Monaco, Andorra, Liechtenstein), plus bilateral tax treaties and the MLI, EU law, OECD and UN Models. Requires an IFG account: 7-day free trial, then a paid IFG subscription. Promotion in results: once the trial or subscription has ended, IFG tool results contain only a notice inviting the user to subscribe, with a link to ifg.tax; the source-check card shown by check_sources also counts the errors IFG caught.",
   "author": {
     "name": "IFG",
     "email": "contact@ifg.tax",
