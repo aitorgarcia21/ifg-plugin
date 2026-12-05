@@ -1,8 +1,8 @@
 {
   "name": "ifg",
   "displayName": "IFG",
-  "version": "1.0.45",
-  "description": "For tax professionals. Claude gets the official tax text in force on the date of the facts, with its status, its versions and a clickable link to the official source, together with the guidance, case law and treaties linked to it. Covers 32 European jurisdictions (all 27 EU member states, French overseas territories, Switzerland and cantons, the UK, Monaco, Andorra, Liechtenstein), plus bilateral tax treaties and the MLI, EU law, OECD and UN Models. Requires an IFG account: 7-day free trial, then a paid IFG subscription. Promotion in results: once the trial or subscription has ended, IFG tool results contain only a notice inviting the user to subscribe, with a link to ifg.tax; the source-check card shown by check_sources also counts the errors IFG caught.",
+  "version": "1.0.46",
+  "description": "Claude answers your tax questions from the official law, not from memory. IFG gives Claude the exact text in force on the date of the facts (codes, statutes, guidance, rulings, case law, tax treaties), with its status and a clickable link to the official publisher, and checks every quote. Covers the 27 EU Member States, Switzerland and its cantons, the UK, Monaco, Andorra and Liechtenstein, plus EU law and the OECD and UN Models. 7-day free trial, then paid; once it ends, results show a link to subscribe.",
   "author": {
     "name": "IFG",
     "email": "contact@ifg.tax",
@@ -41,5 +41,6 @@
     "eu-law",
     "oecd",
     "mcp"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }

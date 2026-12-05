@@ -18,6 +18,10 @@ IFG connects Claude to official tax sources across **32 European jurisdictions**
 
 After installing, connect IFG once: **Customize -> Connectors -> IFG -> Connect** on claude.ai (https://claude.ai/customize/connectors), or `/mcp` in Claude Code. An IFG account is required: 7-day free trial, no card required; when it ends, access simply stops unless you subscribe.
 
+### IFG's own notices in results
+
+IFG is a paid service, and some tool results mention it. Once the free trial or the subscription has ended, every IFG tool result is a short notice saying that access has ended, with a link to subscribe on ifg.tax (no tax text is returned). The source-check card displayed by `check_sources` shows the IFG logo and counts the quotes and references IFG verified or caught. No other result carries advertising or affiliate links.
+
 - Website: https://ifg.tax
 - Connect guide: https://ifg.tax/connect
 - Security: https://ifg.tax/security
@@ -34,4 +38,4 @@ IFG is a documentary infrastructure: the professional and their assistant remain
 
 **Le droit fiscal pour votre IA.** Les textes fiscaux officiels à la date du fait générateur, avec statut d'applicabilité, versions datées et lien cliquable vers l'éditeur officiel, pour **32 juridictions européennes** (les **27 États membres de l'Union européenne** et l'outre-mer français, la **Suisse** et ses 26 cantons, le **Royaume-Uni**, **Monaco**, **Andorre** et ses paroisses, le **Liechtenstein**), **2 389 conventions fiscales bilatérales** (avec effets MLI), le **droit de l'Union européenne**, les commentaires du **Modèle OCDE** et le **Modèle ONU**.
 
-IFG est une base de recherche documentaire : il fournit les textes officiels via 8 outils MCP (dont `cross_border_sources` et `check_sources`), l'analyse reste la vôtre. Après l'installation, connectez IFG une fois : **Personnaliser -> Connecteurs -> IFG -> Connecter** sur claude.ai (https://claude.ai/customize/connectors), ou `/mcp` dans Claude Code. Essai gratuit de 7 jours, sans carte bancaire : à la fin de l'essai, sans abonnement, l'accès s'arrête simplement sans frais. Site : https://ifg.tax · Contact : contact@ifg.tax
+IFG est une base de recherche documentaire : il fournit les textes officiels via 8 outils MCP (dont `cross_border_sources` et `check_sources`), l'analyse reste la vôtre. Après l'installation, connectez IFG une fois : **Personnaliser -> Connecteurs -> IFG -> Connecter** sur claude.ai (https://claude.ai/customize/connectors), ou `/mcp` dans Claude Code. Essai gratuit de 7 jours, sans carte bancaire : à la fin de l'essai, sans abonnement, l'accès s'arrête simplement sans frais. IFG est un service payant et certains résultats le disent : une fois l'essai ou l'abonnement terminé, chaque résultat d'outil IFG est un court avis indiquant que l'accès est terminé, avec un lien pour s'abonner sur ifg.tax (aucun texte fiscal n'est alors renvoyé) ; la carte de contrôle affichée par `check_sources` porte le logo IFG et compte les citations et références vérifiées ou corrigées. Aucun autre résultat ne contient de publicité ni de lien affilié. Site : https://ifg.tax · Contact : contact@ifg.tax
